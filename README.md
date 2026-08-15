@@ -21,16 +21,15 @@ I focus on developing practical projects that combine **Machine Learning, Python
 
 ---
 
-## 🌐 Connect With Me
+# 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/krishna-patel-99b193229/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-patel-99b3192b9/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/kdpatel212)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kdpatel212)
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:kdp9612@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](kdp9612@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge\&logo=vercel\&logoColor=white)](https://kdpatelprotfolio.vercel.app/)
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://kdpatelprotfolio.vercel.app/)
 ---
 
 # 🛠️ Tech Stack
@@ -238,17 +237,6 @@ I'm continuously learning and building projects that combine **AI/ML + Backend D
 
 ---
 
-# 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kdpatel212&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kdpatel212&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 ## 💡 Let's Build Something Together
 
